@@ -1,0 +1,98 @@
+# FAQs - Module 3
+
+## Recipe Hunter
+* [How to set an environment variable?](#q-how-to-set-an-environment-variable)
+* [I can see "Kahúla-Spiked" on the page, but the test does not pass](#q-i-can-see-kahúla-spiked-on-the-page-but-the-test-does-not-pass)
+* [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
+
+## HTTParty
+* [Why am I getting a SSL error when following the lecture example?]()
+
+## Recipe Hunter
+
+### Q: How to set an environment variable?
+**A:** It depends on your OS. If you want to set a *permanent* environment variable:
+
+For **Windows 10**:
+
+* Click on the Windows key and type env; select "Edit the system environment variables"
+* Click "Environment variables..."; select "New..." under **System variables**
+* On **Variable Name**, enter the name of the variable (in this case, **FOOD2FORK_KEY**)
+* On **Variable Value**, enter the value of your API key
+
+For **Linux** and **OSX**:
+
+```
+echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
+```
+
+**NOTE:** there is no need to set the `ENV['FOOD2FORK_SERVER_AND_PORT']`, because this variable will be used only by the grader
+***
+
+### Q: I can see "Kahúla-Spiked" on the page, but the test does not pass
+**A:** If you start Rails server, search for "mocha" and see "Kahúla-Spiked" on the page, but the test does not pass, you need to check the URL for the search page. It has to be **http://localhost:3000/?search=mocha**. The URL tells you two things:
+
+1. The `RecipesController` `index` action must be the root of the application
+2. The parameter name has to be `search` (not `looking_for`)
+
+***
+
+### Q: How to deploy 'Recipe Finder' to Heroku?
+**A:** First, you need to have a Heroku account. After signing up, download and install the Heroku Toolbelt appropriate to your Operating System. Open up the console and type `heroku login`. It fill finish installing the toolbelt and ask you for your credentials. More details on [Heroku Toolbelt](https://toolbelt.heroku.com/) page.
+
+1. Set an environment variable by running 
+  ```
+  heroku config:set FOOD2FORK_KEY=<your-api-key>
+  ```
+
+2. Add the following to your `Gemfile`:
+  ```
+  group :production do
+    gem 'pg'
+    gem 'rails_12factor'
+  end
+  ```
+
+  **a.** Find where `gem 'sqlite3'` is on `Gemfile` and move it to a group, like the following:
+    ```
+    group :development, :test do
+      gem 'sqlite3'
+    end
+    ```
+
+  **b.** Run `bundle --without production`
+
+  **NOTE:** You should not make changes on `Gemfile` before submitting your work to be graded. Consider deploying your app to Heroku after you pass the assignment.
+
+3. If you have not yet done so, initialize and commit to git:
+  ```
+  git init
+  git add .
+  git commit -m "initial commit"
+  ```
+
+4. Create a heroku app
+  ```
+  heroku create recipefinder-<a-random-number>
+  ```
+
+5. Push to Heroku: `git push heroku master`
+
+6. Migrate your database: `heroku run rake db:migrate`
+
+7. Visit you application! `heroku open`
+
+More information on [Heroku Dev Center](https://devcenter.heroku.com/)
+***
+
+## HTTParty
+
+### Q: Why am I getting a SSL error when following the lecture example?
+**A:** You need to turn off the SSL verification by adding 
+
+```
+default_options.update(verify: false)
+``` 
+
+to `Coursera` class. You can check the app created for the lecture here: https://github.com/jhu-ep-coursera/fullstack-course1-module3
+***
