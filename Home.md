@@ -6,7 +6,7 @@
 * [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
 
 ## HTTParty
-* [Why am I getting a SSL error when following the lecture example?]()
+* [Why am I getting a SSL error when following the lecture example?](i#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
 
 ## Recipe Hunter
 
