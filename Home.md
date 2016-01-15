@@ -38,7 +38,7 @@ echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
 ***
 
 ### Q: How to deploy 'Recipe Finder' to Heroku?
-**A:** First, you need to have a Heroku account. After signing up, download and install the Heroku Toolbelt appropriate to your Operating System. Open up the console and type `heroku login`. It fill finish installing the toolbelt and ask you for your credentials. More details on [Heroku Toolbelt](https://toolbelt.heroku.com/) page.
+**A:** First, you need to have a Heroku account. After signing up, download and install the Heroku Toolbelt appropriate to your Operating System. Open up the console and type `heroku login`. It will finish installing the toolbelt and ask you for your credentials. More details on [Heroku Toolbelt](https://toolbelt.heroku.com/) page.
 
 1. Set an environment variable by running 
   ```
