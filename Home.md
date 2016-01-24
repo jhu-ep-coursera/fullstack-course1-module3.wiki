@@ -94,5 +94,5 @@ More information on [Heroku Dev Center](https://devcenter.heroku.com/)
 default_options.update(verify: false)
 ``` 
 
-to `Coursera` class. You can check the app created for the lecture here: https://github.com/jhu-ep-coursera/fullstack-course1-module3/blob/master/app/models/coursera.rb#L4
+inside `Coursera` class. You can check the app created for the lecture here: https://github.com/jhu-ep-coursera/fullstack-course1-module3/blob/master/app/models/coursera.rb#L4
 ***
