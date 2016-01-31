@@ -2,11 +2,13 @@
 
 ## Recipe Hunter
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
+* [My app works, but the tests say the environment variables are not set]()
 * [I can see "Kahúla-Spiked" on the page, but the test does not pass](#q-i-can-see-kahúla-spiked-on-the-page-but-the-test-does-not-pass)
 * [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
 
 ## HTTParty
 * [Why am I getting a SSL error when following the lecture example?](#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
+***
 
 ## Recipe Hunter
 
@@ -27,6 +29,10 @@ echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
 ```
 
 **NOTE:** there is no need to set the `ENV['FOOD2FORK_SERVER_AND_PORT']`, because this variable will be used only by the grader
+***
+
+### Q: My app works, but the tests say the environment variables are not set
+**A:** According to the assignment instructions, the `rspec` command can be run from any location. However, the tests are looking for the `strings` "FOOF2FORK_KEY" and "FOOD2FORK_SERVER_AND_PORT" within "./app" (relative path to app directory). That means that the tests have to be run from the root.
 ***
 
 ### Q: I can see "Kahúla-Spiked" on the page, but the test does not pass
