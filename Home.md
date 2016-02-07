@@ -5,6 +5,7 @@
 * [My app works, but the tests say the environment variables are not set](#q-my-app-works-but-the-tests-say-the-environment-variables-are-not-set)
 * [I can see "Kahúla-Spiked" on the page, but the test does not pass](#q-i-can-see-kahúla-spiked-on-the-page-but-the-test-does-not-pass)
 * [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
+* [Why am I getting 'uninitialized constant Capybara' when running rspec?](#q-why-am-i-getting-uninitialized-constant-capybara-when-running-rspec)
 
 ## HTTParty
 * [Why am I getting a SSL error when following the lecture example?](#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
@@ -91,6 +92,10 @@ echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
 More information on [Heroku Dev Center](https://devcenter.heroku.com/)
 ***
 
+### Q: Why am I getting 'uninitialized constant Capybara' when running rspec?
+**A:** Together with the rspec folder provided, there is also an _.rspec_ file that contains `--require spec_helper` which tells rspec to include _spec_helper.rb_ file located inside the _spec_ folder. The _spec_helper.rb_ includes the necessary Capybara files. If you are getting this error - the chances are you did not copy over the _.rspec_ file.
+
+***
 ## HTTParty
 
 ### Q: Why am I getting a SSL error when following the lecture example?
