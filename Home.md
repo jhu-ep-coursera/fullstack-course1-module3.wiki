@@ -33,7 +33,7 @@ echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
 ***
 
 ### Q: My app works, but the tests say the environment variables are not set
-**A:** According to the assignment instructions, the `rspec` command can be run from any location. However, the tests are looking for the `strings` "FOOF2FORK_KEY" and "FOOD2FORK_SERVER_AND_PORT" within `./app` (relative path to `app` directory). That's why the tests have to be run from the root. Because of this, please copy the _spec_ folder and _.rspec_ file to be alongside the _app_ directory prior to running the `rspec` command.
+**A:** According to the assignment instructions, the `rspec` command can be run from any location. However, the tests are looking for the `strings` "FOOF2FORK_KEY" and "FOOD2FORK_SERVER_AND_PORT" within `./app` (relative path to `app` directory). That's why the tests have to be run from the root of your application (the folder that contains the _app_ directory). Because of this, please copy the _spec_ folder and _.rspec_ file to be alongside the _app_ directory prior to running the `rspec` command.
 ***
 
 ### Q: I can see "Kahúla-Spiked" on the page, but the test does not pass
