@@ -3,6 +3,7 @@
 ## Recipe Hunter
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
 * [My app works, but the tests say the environment variables are not set](#q-my-app-works-but-the-tests-say-the-environment-variables-are-not-set)
+* [My app works on the browser, but does not pass the tests](#q-my-app-works-on-the-browser-but-does-not-pass-the-tests)
 * [I can see "Kahúla-Spiked" on the page, but the test does not pass](#q-i-can-see-kahúla-spiked-on-the-page-but-the-test-does-not-pass)
 * [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
 * [Why am I getting 'uninitialized constant Capybara' when running RSpec?](#q-why-am-i-getting-uninitialized-constant-capybara-when-running-rspec)
@@ -34,6 +35,21 @@ echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
 
 ### Q: My app works, but the tests say the environment variables are not set
 **A:** According to the assignment instructions, the `rspec` command can be run from any location. However, the tests are looking for the `strings` "FOOF2FORK_KEY" and "FOOD2FORK_SERVER_AND_PORT" within `./app` (relative path to `app` directory). That's why the tests have to be run from the root of your application (the folder that contains the _app_ directory). Because of this, please copy the _spec_ folder and _.rspec_ file to be alongside the _app_ directory prior to running the `rspec` command.
+***
+
+### Q: My app works on the browser, but does not pass the tests
+**A:** Take a look at the error messages you get when you run `rspec`. If you see something like the following: 
+
+```shell
+Failures:
+1) Recipes App displays 'Kahlúa-Spiked' when request parameter 'search' is mocha
+(...) # left out to make it more readable
+
+Request to 'http://localhost:3000?search=mocha' failed to reach server, check DNS and/or server status
+```
+The message you are seeing is basically saying that your server is not running.
+
+Make sure you leave your server running in one window (`rails server`) and *run the RSpec tests from another terminal window*. 
 ***
 
 ### Q: I can see "Kahúla-Spiked" on the page, but the test does not pass
