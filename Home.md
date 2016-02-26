@@ -1,6 +1,7 @@
 # FAQs - Module 3
 
 ## Recipe Hunter
+* [API Key: None when singing into API Admin](#q-api-key-none)
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
 * [My app works, but the tests say the environment variables are not set](#q-my-app-works-but-the-tests-say-the-environment-variables-are-not-set)
 * [My app works on the browser, but does not pass the tests](#q-my-app-works-on-the-browser-but-does-not-pass-the-tests)
@@ -14,6 +15,8 @@
 
 ## Recipe Hunter
 
+### Q: API Key: None?
+**A:** You have to create an account and sign in using that account. If you sign in with Facebook, your API Key will be `None` (which is kinda useless).
 ### Q: How to set an environment variable?
 **A:** It depends on your OS. If you want to set a *permanent* environment variable:
 
