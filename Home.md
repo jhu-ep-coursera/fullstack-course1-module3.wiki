@@ -1,7 +1,7 @@
 # FAQs - Module 3
 
 ## Recipe Hunter
-* [API Key: None when singing into API Admin](#q-api-key-none)
+* ["API Key: None" when signing into API Admin section of Food2Fork site?](#q-api-key-none)
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
 * [My app works, but the tests say the environment variables are not set](#q-my-app-works-but-the-tests-say-the-environment-variables-are-not-set)
 * [My app works on the browser, but does not pass the tests](#q-my-app-works-on-the-browser-but-does-not-pass-the-tests)
