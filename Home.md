@@ -53,6 +53,8 @@ Request to 'http://localhost:3000?search=mocha' failed to reach server, check DN
 The message you are seeing is basically saying that your server is not running.
 
 Make sure you leave your server running in one window (`rails server`) and *run the RSpec tests from another terminal window*. 
+
+Notice that usually, you would not have to have the server up and running separately, but because we are using blackbox testing here - you do.  
 ***
 
 ### Q: I can see "Kahúla-Spiked" on the page, but the test does not pass
