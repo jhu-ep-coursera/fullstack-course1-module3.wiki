@@ -69,12 +69,17 @@ Notice that usually, you would not have to have the server up and running separa
 ### Q: How to deploy 'Recipe Finder' to Heroku?
 **A:** First, you need to have a Heroku account. After signing up, download and install the Heroku Toolbelt appropriate to your Operating System. Open up the console and type `heroku login`. It will finish installing the toolbelt and ask you for your credentials. More details on [Heroku Toolbelt](https://toolbelt.heroku.com/) page.
 
-1. Set an environment variable by running 
+1. Create a heroku app
+  ```
+  heroku create recipefinder-<a-random-number>
+  ```
+
+2. Set an environment variable by running 
   ```
   heroku config:set FOOD2FORK_KEY=<your-api-key>
   ```
 
-2. Add the following to your `Gemfile`:
+3. Add the following to your `Gemfile`:
   ```
   group :production do
     gem 'pg'
@@ -93,16 +98,11 @@ Notice that usually, you would not have to have the server up and running separa
 
   **NOTE:** You should not make changes on `Gemfile` before submitting your work to be graded. Consider deploying your app to Heroku after you pass the assignment.
 
-3. If you have not yet done so, initialize and commit to git:
+4. If you have not yet done so, initialize and commit to git:
   ```
   git init
   git add .
   git commit -m "initial commit"
-  ```
-
-4. Create a heroku app
-  ```
-  heroku create recipefinder-<a-random-number>
   ```
 
 5. Push to Heroku: `git push heroku master`
