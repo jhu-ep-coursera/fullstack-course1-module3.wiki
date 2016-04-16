@@ -11,7 +11,7 @@
 * [I am unable to install `gem 'pg'`](#q-i-am-unable-to-install-gem-pg)
 
 ## Practice Assignment 
-* [Should I disable WebMock for the tests to pass?]()
+* [Should I disable WebMock for the tests to pass?](https://github.com/jhu-ep-coursera/fullstack-course1-module3/wiki#q-should-i-disable-webmock-for-the-tests-to-pass)
 
 ## HTTParty
 * [Why am I getting a SSL error when following the lecture example?](#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
@@ -137,10 +137,12 @@ bundle install --without production
 
 When you get that error, check two things: 
 
-1. The query argument
+1. **The query argument**
+
   According to the [API Documentation](http://food2fork.com/about/api), one of the accepted parameters is named `q` (not `query`). This means that, "*HTTP GET request must have the "q=keyword" query argument*" (**Technical Requirement #4**). 
 
-2. The argument passed to `base_uri`
+2. **The argument passed to `base_uri`**
+
   In the same **Technical Requirement #4**, it says that the query should be to the *"/search" route*. The tests were designed in a way that "/search" should be passed to the GET request, and not to `base uri`. 
 
   One of the tests will concatenate the [`base_uri + '/search'`](https://github.com/jhu-ep-coursera/fullstack-course1-module3/blob/master/Assignments/Lesson03-Assignment01-HTTP-Client/student-start/spec/recipe_spec.rb#L32), so it would cause the test to have `http://food2fork.com/api/search/search` and it would no be valid.
