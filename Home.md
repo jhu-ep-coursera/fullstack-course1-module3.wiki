@@ -132,7 +132,7 @@ bundle install --without production
 ***
 
 ### Q: Why am I getting a `Malformed feedback` message from the grader?
-**A:** You get this error message if you have **puts** or **print** statements in your code. Remove those statements and then resubmit.
+**A:** You get this error message if you have `puts` or `print` statements in your code. Remove those statements and then resubmit.
 ***
 
 ## Practice Assignment
