@@ -9,6 +9,7 @@
 * [How to deploy 'Recipe Finder' to Heroku?](#q-how-to-deploy-recipe-finder-to-heroku)
 * [Why am I getting 'uninitialized constant Capybara' when running RSpec?](#q-why-am-i-getting-uninitialized-constant-capybara-when-running-rspec)
 * [I am unable to install `gem 'pg'`](#q-i-am-unable-to-install-gem-pg)
+* [Why am I getting a `Malformed feedback` message from the grader?](#q-why-am-i-getting-a-malformed-feedback-message-from-the-grader)
 
 ## Practice Assignment 
 * [Should I disable WebMock for the tests to pass?](https://github.com/jhu-ep-coursera/fullstack-course1-module3/wiki#q-should-i-disable-webmock-for-the-tests-to-pass)
@@ -128,8 +129,12 @@ You can just
 ```shell
 bundle install --without production
 ```
-
 ***
+
+### Q: Why am I getting a `Malformed feedback` message from the grader?
+**A:** You get this error message if you have **puts** or **print** statements in your code. Remove those statements and then resubmit.
+***
+
 ## Practice Assignment
 
 ### Q: Should I disable WebMock for the tests to pass?
