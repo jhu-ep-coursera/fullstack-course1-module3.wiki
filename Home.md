@@ -1,5 +1,11 @@
 # FAQs - Module 3
 
+**Important note:** The course was designed to work with version 4.2.3 of Rails. If you're encountering trouble submitting your application, please make sure you're not using version 5.0. You can create a 4.2.3 app with:
+
+```
+rails _4.2.3_ new application_name
+```
+
 ## Recipe Hunter
 * ["API Key: None" when signing into API Admin section of Food2Fork site?](#q-api-key-none)
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
