@@ -141,6 +141,27 @@ bundle install --without production
 **A:** You get this error message if you have `puts` or `print` statements in your code. Remove those statements and then resubmit.
 ***
 
+## Creating your First Application
+
+### Q: hello.html.erb doesn't work
+I modified my hello.html.erb exactly like it appears in the video and tried to run
+
+http://localhost:3000/greeter/hello
+
+to see it, but I get the following error:
+
+Showing C:/Sites/my_first_app/app/views/layouts/application.html.erb where line #5 raised:
+
+`TypeError: unsupported property or method in object.`
+
+Rails.root: C:/Sites/my_first_app
+
+What am I doing wrong?
+
+**A:** Install Node.js and restart your computer and the problem should be fixed
+
+https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki#q-how-to-fix-the-execjsprogramerror
+
 ## Practice Assignment
 
 ### Q: Should I disable WebMock for the tests to pass?
