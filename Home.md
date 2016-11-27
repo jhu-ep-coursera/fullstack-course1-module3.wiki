@@ -38,10 +38,16 @@ For **Windows 10**:
 * On **Variable Name**, enter the name of the variable (in this case, **FOOD2FORK_KEY**)
 * On **Variable Value**, enter the value of your API key
 
-For **Linux** and **OSX**:
+For **Linux** 
 
 ```
 echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.profile
+```
+
+For **OSX**
+
+```
+echo 'export FOOD2FORK_KEY = "Your API Key"' >> ~/.bash_profile
 ```
 
 **NOTE:** there is no need to set the `ENV['FOOD2FORK_SERVER_AND_PORT']`, because this variable will be used only by the grader
