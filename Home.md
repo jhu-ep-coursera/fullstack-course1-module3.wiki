@@ -168,6 +168,16 @@ What am I doing wrong?
 
 https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki#q-how-to-fix-the-execjsprogramerror
 
+### Q: Why am I seeing Cliver::Dependency::NotFound when I run rspec?
+
+I get the following error when I run rspec:
+
+"Cliver::Dependency::NotFound:
+
+Could not find an executable at given path 'c:/Program Files/phantomjs-2.1.1-windows/bin/phantomjs.EXE'.If this path was not specified explicitly, it is probably a bug in [Cliver](https://github.com/yaauie/cliver/issues)."
+
+**A:** Make sure that the folder for phantomjs folder is under a folder which doesn't have spaces in it. For example, c:/phantomjs/phantomjs-2.1.1-windows/bin is OK.
+
 ## Practice Assignment
 
 ### Q: Should I disable WebMock for the tests to pass?
