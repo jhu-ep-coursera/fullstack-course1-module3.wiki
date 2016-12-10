@@ -17,6 +17,9 @@ rails _4.2.3_ new application_name
 * [I am unable to install `gem 'pg'`](#q-i-am-unable-to-install-gem-pg)
 * [Why am I getting a `Malformed feedback` message from the grader?](#q-why-am-i-getting-a-malformed-feedback-message-from-the-grader)
 
+## Creating your First Application
+* [Why am I seeing Cliver::Dependency::NotFound after running rspec?](#q-why-am-i-seeing-cliver-dependency-when-i-run-rspec)
+
 ## Practice Assignment 
 * [Should I disable WebMock for the tests to pass?](https://github.com/jhu-ep-coursera/fullstack-course1-module3/wiki#q-should-i-disable-webmock-for-the-tests-to-pass)
 
@@ -168,7 +171,7 @@ What am I doing wrong?
 
 https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki#q-how-to-fix-the-execjsprogramerror
 
-### Q: Why am I seeing Cliver::Dependency::NotFound when I run rspec?
+### Q: Why am I seeing cliver dependency error when I run rspec?
 
 I get the following error when I run rspec:
 
