@@ -18,6 +18,7 @@ rails _4.2.3_ new application_name
 * [Why am I getting a `Malformed feedback` message from the grader?](#q-why-am-i-getting-a-malformed-feedback-message-from-the-grader)
 
 ## Creating your First Application
+* [hello.html.erb does not work](#q-error-with-html-erb-file-for-greeter)
 * [Why am I seeing Cliver::Dependency::NotFound after running rspec?](#q-why-am-i-seeing-cliver-dependency-error-when-i-run-rspec)
 
 ## Practice Assignment 
@@ -152,7 +153,7 @@ bundle install --without production
 
 ## Creating your First Application
 
-### Q: hello.html.erb doesn't work
+### Q: Error with html erb file for greeter
 I modified my hello.html.erb exactly like it appears in the video and tried to run
 
 http://localhost:3000/greeter/hello
