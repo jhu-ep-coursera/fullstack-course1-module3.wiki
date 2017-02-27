@@ -6,6 +6,8 @@
 rails _4.2.3_ new application_name
 ```
 
+Please make sure that you are using Ruby 2.2.3 (or a more recent version in the 2.2 series). Ruby 2.3 may or may not work while Ruby 2.4 is known to be incompatible with Rails 4.2.3.
+
 ## Recipe Hunter
 * ["API Key: None" when signing into API Admin section of Food2Fork site?](#q-api-key-none)
 * [How to set an environment variable?](#q-how-to-set-an-environment-variable)
