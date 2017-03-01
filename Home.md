@@ -1,12 +1,12 @@
 # FAQs - Module 3
 
-**Important note:** The course was designed to work with version 4.2.3 of Rails. If you're encountering trouble submitting your application, please make sure you're not using version 5.0. You can create a 4.2.3 app with:
+**Important note:** The course was designed to work with **Rails 4.2.3**. If you're encountering trouble submitting your application, please make sure you're not using version 5.0. You can create a 4.2.3 app with:
 
 ```
 rails _4.2.3_ new application_name
 ```
 
-Please make sure that you are using Ruby 2.2.3 (or a more recent version in the 2.2 series). Ruby 2.3 may or may not work while Ruby 2.4 is known to be incompatible with Rails 4.2.3.
+Please make sure that you are using **Ruby 2.2.3** (or a more recent version in the 2.2 series). Ruby 2.3 is not officially supported while Ruby 2.4 is confirmed to be incompatible with Rails 4.2.3.
 
 ## Recipe Hunter
 * ["API Key: None" when signing into API Admin section of Food2Fork site?](#q-api-key-none)
