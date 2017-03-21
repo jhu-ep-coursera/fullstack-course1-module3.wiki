@@ -18,7 +18,7 @@ rails _4.2.3_ new application_name
 * [Why am I getting 'uninitialized constant Capybara' when running RSpec?](#q-why-am-i-getting-uninitialized-constant-capybara-when-running-rspec)
 * [I am unable to install `gem 'pg'`](#q-i-am-unable-to-install-gem-pg)
 * [Why am I getting a `Malformed feedback` message from the grader?](#q-why-am-i-getting-a-malformed-feedback-message-from-the-grader)
-* [How can I find out if my application has been generated using Rails 5?]
+* [How can I find out if my application has been generated using Rails 5?](#q-how-can-i-find-out-if-my-application-has-been-generated-using-rails-5)
 ## Creating your First Application
 * [hello.html.erb does not work](#q-error-with-html-erb-file-for-greeter)
 * [Why am I seeing Cliver::Dependency::NotFound after running rspec?](#q-why-am-i-seeing-cliver-dependency-error-when-i-run-rspec)
