@@ -150,8 +150,11 @@ bundle install --without production
 ***
 
 ### Q: Why am I getting a `Malformed feedback` message from the grader?
-**A:** You get this error message if you have `puts` or `print` statements in your code. Remove those statements and then resubmit.
-***
+**A1:** You get this error message if you have `puts` or `print` statements in your code. Remove those statements and then resubmit.
+**A2:** Your application may have been generated using Rails 5, which is incompatible with the grader.
+
+### Q: How can I find out if my application has been generated using Rails 5?
+**A:** Rails 5 will be referenced in the Gemfile that is generated as part of the application, replacing this file with the Gemfile given for the assignment (using Rails 4.2) will not work, as the rest of the application is still incompatible with Rails 4. There will also be extra files like `config/initializers/new_framework_defaults.rb`.
 
 ## Creating your First Application
 
