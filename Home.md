@@ -28,6 +28,7 @@ rails _4.2.3_ new application_name
 
 ## HTTParty
 * [Why am I getting a SSL error when following the lecture example?](#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
+* [Did Coursera API Change?]
 ***
 
 ## Recipe Hunter
@@ -217,3 +218,20 @@ default_options.update(verify: false)
 
 inside `Coursera` class. You can check the app created for the lecture here: https://github.com/jhu-ep-coursera/fullstack-course1-module3/blob/master/app/models/coursera.rb#L4
 ***
+
+### Q: Did Coursera API Change?
+**A:** Yes
+
+Coursera has updated its api, the documentation for it is available at
+
+https://docs.google.com/document/d/15gwppUMLp0s1OhbzFZvFSeTbvFkRfSFIkiIKrEP6cUA/edit#
+
+In the video it says: https://api.coursera.org/api/catalog.v1
+The new address is: https://api.coursera.org/api/courses.v1
+
+This change would have to take place in courses.rb
+
+The image tags and short description tags have changed, so that means wherever it says to have the courseIcon (or something like that) put, verbatim, "photoUrl", and wherever it says "shortDescription" put "description"
+
+This will make images and the descriptions appear
+
