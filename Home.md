@@ -28,7 +28,7 @@ rails _4.2.3_ new application_name
 
 ## HTTParty
 * [Why am I getting a SSL error when following the lecture example?](#q-why-am-i-getting-a-ssl-error-when-following-the-lecture-example)
-* [Did Coursera API Change?]
+* [Did Coursera API Change?](#q-did-coursera-api-change)
 ***
 
 ## Recipe Hunter
