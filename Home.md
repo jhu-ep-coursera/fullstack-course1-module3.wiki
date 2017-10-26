@@ -220,5 +220,4 @@ inside `Coursera` class. You can check the app created for the lecture here: htt
 ***
 
 ### Q: Did Coursera API Change?
-**A:** Yes. See the following document  https://docs.google.com/document/d/15gwppUMLp0s1OhbzFZvFSeTbvFkRfSFIkiIKrEP6cUA/edit#
-
+**A:** Yes. See the following https://building.coursera.org/developer-program 🎆 
