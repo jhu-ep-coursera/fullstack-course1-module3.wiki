@@ -142,7 +142,7 @@ More information on [Heroku Dev Center](https://devcenter.heroku.com/)
 ***
 
 ### Q: I am unable to install `gem 'pg'`
-**A:** You don't really need `pg` gem to be installed in your local environment (since you are running in development mode and working with `sqlite`). The gem is used on production by Heroku, that is not going to have a problem installing it.
+**A:** You don't really need `pg` gem to be installed in your local environment (since you are running in development mode and working with `sqlite`). The gem is used in production by Heroku, that is not going to have a problem installing it.
 
 You can just
 ```shell
