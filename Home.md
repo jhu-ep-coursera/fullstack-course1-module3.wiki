@@ -22,7 +22,7 @@ rails _4.2.3_ new application_name
 ## Creating your First Application
 * [hello.html.erb does not work](#q-error-with-html-erb-file-for-greeter)
 * [Why am I seeing Cliver::Dependency::NotFound after running rspec?](#q-why-am-i-seeing-cliver-dependency-error-when-i-run-rspec)
-
+* SQLITE Error? [https://github.com/jhu-ep-coursera/fullstack-course1-module3/wiki#q-sqlite-error]
 ## Practice Assignment 
 * [Should I disable WebMock for the tests to pass?](https://github.com/jhu-ep-coursera/fullstack-course1-module3/wiki#q-should-i-disable-webmock-for-the-tests-to-pass)
 
