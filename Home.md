@@ -159,6 +159,19 @@ bundle install --without production
 
 ## Creating your First Application
 
+### Q: sqlite error
+I am getting some kind of a sqlite installation error
+
+**A:** The new version of sqlite is hard to install on some platforms. Therefore, after creating your Rails app, update your `Gemfile` to say 
+
+`gem 'sqlite3', '1.3.13'`
+
+instead of just
+
+`gem 'sqlite'`
+
+Then, run `bundle update`.
+
 ### Q: Error with html erb file for greeter
 I modified my hello.html.erb exactly like it appears in the video and tried to run
 
